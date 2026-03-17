@@ -1,0 +1,834 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+    width:1420px;
+    margin: 0 auto;
+}
+
+/************ header ***********/
+.header{
+    width:100%;
+    padding: 9px 0;
+    background-color: #26337C;
+}
+
+@font-face {
+    font-family: 'FuturaStdBook';
+    src: url(../fonts/futura-std-4/FuturaStdBook.otf);
+}
+
+.header-text{
+    width: 100%;
+    padding: 8px;
+    margin: 0 auto;
+    text-align: center;
+    color: white;
+    font-size: 12px;
+    font-family: 'FuturaStdBook';
+    cursor: pointer;
+}
+
+.header-a{
+    color: white;
+    text-underline-offset: 0.35em;
+}
+
+/************ navber ***********/
+
+.nav-sec{ 
+    width: 100%;
+    padding:10px 30px;
+    background-color: black;
+    position: relative;
+    z-index: 9999;
+}
+
+.nav-content{
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.nav-box{
+    display: flex;
+}
+
+.nav-box1{
+    font-family: 'FuturaStdBook';
+    font-size: 14px;
+    align-content: center;
+    text-align: center;
+}
+/************ nav-text1 ***********/
+.nav-text1{
+    width: 120.64px;
+    position: relative;
+}
+
+.dropdown{
+    width: 1420px;
+    font-size: 12px;
+    visibility: hidden;
+    position: absolute;
+    top:0;
+    left: -30px;
+    background-color:#161616e6;
+    z-index: -1;
+}
+
+.nav-text1:hover .dropdown{
+    visibility:visible;
+}
+
+.dropdown-flex{
+    display: flex;
+    text-align: left;
+    line-height: 35px;
+    margin: 50px 0px;
+}
+
+.dropdown-ul{
+    list-style: none;
+    margin-left: 70px;
+}
+
+@font-face {
+    font-family: 'FuturaStdBookbold';
+    src: url(../fonts/futura-std-4/FuturaStdBoldOblique.otf);
+}
+
+.dropdown-li-active{
+    color: #d7d8e0;
+    margin-bottom: 20px;
+    font-family: 'FuturaStdBookbold';
+}
+
+.dropdown-li{
+    list-style: none;
+    color: #d7d8e0;
+}
+
+.dropdown-li:hover{
+    text-decoration: underline;
+}
+
+.nav-text1::after{
+    content: '';
+    width:0px;
+    height: 2px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top:25px;
+    left:10px;
+    transition: .4s ease-in;
+    -webkit-transition: .4s ease-in;
+    -moz-transition: .4s ease-in;
+    -ms-transition: .4s ease-in;
+    -o-transition: .4s ease-in;
+}
+
+.nav-text1:hover::after{
+    width: 85%;
+}
+
+.dropdown-img{
+    margin-top: 30px;
+    margin-left: 350px;
+}
+
+.skin-img{
+    width: 300px;
+}
+
+@font-face {
+    font-family: 'FuturaStdBooksemi';
+    src: url(../fonts/futura-std-4/FuturaStdBold.otf);
+}
+
+.skin-buttom{
+    width: 190px;
+    font-size: 14px;
+    font-family: 'FuturaStdBooksemi';
+    letter-spacing: 1px;
+    background: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    align-items: center;
+    text-align: center;
+    padding: 8px 0px;
+}
+/************ nav-text2 ***********/
+.nav-text2{
+    width: 80px;
+    position: relative;
+}
+
+.dropdown2{
+    width: 1420px;
+    display: none;
+    font-size: 12px;
+    position: absolute;
+    top:200%;
+    left: -150.5px;
+    background-color:#161616e6;
+    z-index: -1;
+}
+
+.nav-text2:hover .dropdown2{
+    display: block;
+}
+
+.nav-text2::after{
+    content: '';
+    width:0px;
+    height: 2px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top:25px;
+    left: 10px;
+    transition: .4s ease-in;
+    -webkit-transition: .4s ease-in;
+    -moz-transition: .4s ease-in;
+    -ms-transition: .4s ease-in;
+    -o-transition: .4s ease-in;
+}
+
+.nav-text2:hover::after{
+    width: 80%;
+}
+
+/************ nav-text3 ***********/
+.nav-text3{
+    width: 102.42px;
+    position: relative;
+}
+
+.nav-text3::after{
+    content: '';
+    width:0px;
+    height: 2px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top:25px;
+    left: 10px;
+    transition: .4s ease-in;
+    -webkit-transition: .4s ease-in;
+    -moz-transition: .4s ease-in;
+    -ms-transition: .4s ease-in;
+    -o-transition: .4s ease-in;
+}
+
+.nav-text3:hover::after{
+    width: 80%;
+}
+
+.dropdown3{
+    width: 1420px;
+    display: none;
+    font-size: 12px;
+    position: absolute;
+    top:200%;
+    left: -225.5px;
+    background-color:#161616e6;
+    z-index: -1;
+}
+
+
+.nav-text3:hover .dropdown3{
+    display: block;
+}
+
+.dropdown-img{
+    margin-top: 30px;
+    margin-left: 350px;
+}
+
+.skin-img{
+    width: 300px;
+}
+
+@font-face {
+    font-family: 'FuturaStdBooksemi';
+    src: url(../fonts/futura-std-4/FuturaStdBold.otf);
+}
+
+.skin-buttom{
+    width: 190px;
+    font-size: 14px;
+    font-family: 'FuturaStdBooksemi';
+    letter-spacing: 1px;
+    background: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    align-items: center;
+    text-align: center;
+    padding: 8px 0px;
+}
+
+/************ nav-text4 ***********/
+.nav-text4{
+    width: 81.09px;
+    position: relative;
+}
+
+.nav-text4::after{
+    content: '';
+    width:0px;
+    height: 2px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top:25px;
+    left: 9px;
+    transition: .4s ease-in;
+    -webkit-transition: .4s ease-in;
+    -moz-transition: .4s ease-in;
+    -ms-transition: .4s ease-in;
+    -o-transition: .4s ease-in;
+}
+
+.nav-text4:hover::after{
+    width: 75%;
+}
+
+.dropdown4{
+    width: 1420px;
+    display: none;
+    font-size: 12px;
+    position: absolute;
+    top:200%;
+    left: -328px;
+    background-color:#161616e6;
+    z-index: -1;
+}
+
+.nav-text4:hover .dropdown4{
+    display: block;
+}
+
+.dropdown-img1{
+    margin-top: 20px;
+    margin-left: 900px;
+}
+
+.skin-img1{
+    width: 250px;
+}
+
+@font-face {
+    font-family: 'FuturaStdBooksemi';
+    src: url(../fonts/futura-std-4/FuturaStdBold.otf);
+}
+
+.button{
+    width: 250px;
+    font-size: 14px;
+    font-family: 'FuturaStdBooksemi';
+    letter-spacing: 1px;
+    background: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    align-items: center;
+    text-align: center;
+    padding: 8px 0px;
+}
+
+/************ nav-text5 ***********/
+.nav-text5{
+    width: 97.3px;
+    position: relative;
+}
+
+.nav-text5::after{
+    content: '';
+    width:0px;
+    height: 2px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top:25px;
+    left: 9px;
+    transition: .4s ease-in;
+    -webkit-transition: .4s ease-in;
+    -moz-transition: .4s ease-in;
+    -ms-transition: .4s ease-in;
+    -o-transition: .4s ease-in;
+}
+
+.nav-text5:hover::after{
+    width: 76%;
+}
+
+.dropdown5{
+    width: 1420px;
+    display: none;
+    font-size: 12px;
+    position: absolute;
+    top:200%;
+    left: -409px;
+    background-color:#161616e6;
+    z-index: -1;
+}
+
+
+.nav-text5:hover .dropdown5{
+    display: block;
+}
+
+.nav-a{
+    color: white;
+    text-decoration: none;
+}
+
+/* logo */
+
+.logo-img{
+    width: 38px;
+}
+
+.logo-ber{
+    width: 501.14px;
+    display: flex;
+}
+
+/* group */
+
+.grp-icon{
+    width: 140px;
+    display: flex;
+    align-items: center;
+}
+
+.grp-img{
+    width: 30px;
+    margin-right: 6px;
+}
+
+.grp-a{
+    color: white;
+    font-family: 'FuturaStdBook';
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.grp-a:hover{
+    text-decoration: underline;
+    text-underline-offset: .35em;
+}
+
+/* search */
+.logo-search{
+    width: 170px;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 8px 0px;
+    margin-left: 17px;
+}
+
+.search-icon{
+    width: 25px;
+    height: 24px;
+    margin-left: 20px;
+}
+
+.search{
+    width: 110px;
+    border: none;
+    color: #ffffff;
+    background-color: transparent;
+    margin-left: 10px;
+    font-size: 14px;
+    font-family: 'FuturaStdBook';
+    outline: 2px solid transparent;
+}
+
+/* logo-ber-icon */
+.logo-icon-ber{
+    width: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 23px;
+}
+
+.flag{
+    width: 25px;
+}
+
+.love{
+    width: 27px;
+}
+
+.profile{
+    width: 22px;
+}
+
+.shopping{
+    width: 28px;
+}
+
+
+/* offer-ber-content */
+
+.offer-ber-content{
+    width: 100%;
+    align-items: center;
+    display: flex;
+    cursor: pointer;
+    background-color: black;
+    border-top: 1px solid #3c3a4a;
+    border-bottom: 1px solid #3c3a4a;
+}
+
+.offer-ber-box{
+    width: 235px;
+    margin-left: 12px;
+    padding: 10px 8px;
+    border-right: 1px solid #3a3c4a;
+}
+
+.offer-box{
+    width: 278px;
+    margin: auto;
+    display: flex;
+}
+
+.img-box{
+    width: 57px;
+    height: 57px;
+    border-radius: 50%;
+    background-color: rgb(241, 200, 207);
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+.offer-img{
+    width: 57px;
+}
+
+.offer-text{
+    width: 162px;
+    padding-left: 15px;
+    color: #ffffff;
+}
+
+@font-face {
+    font-family: 'FuturaStdBookbold';
+    src: url(../fonts/futura-std-4/FuturaStdBoldOblique.otf);
+}
+
+.offer-p1{
+    font-family:'FuturaStdBookbold';
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.offer-p2{
+    font-family: 'FuturaStdBook';
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.offer-p2:hover{
+    text-decoration: underline;
+}
+
+/* vdo-ber */
+
+.vdo{
+    display: block;
+    width: 100%;
+    margin: 0;
+}
+
+/*  marquee */
+
+.marquee-box{
+    padding: 25px 0px;
+    overflow: hidden;
+    background: #B37EC4; 
+}
+
+.maequee-img-box{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+@font-face {
+    font-family: 'Futura Now Text';
+    src: url(../fonts/futura-std-4/FuturaStdHeavy.otf);
+}
+
+.marquee{
+    font-family: 'Futura Now Text';
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    font-size: 26px;
+    color: #000;
+    margin-left: 30px;
+}
+
+.marquee-img{
+    width: 40px;
+    margin-right: 20px;
+}
+
+.marquee-img2{
+    width: 30px;
+    margin-right: 20px;
+}
+
+/********** arrivels *************/
+
+.arrival-text{
+    width:50%;
+    padding: 36px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.arrival-p{
+    color:#000;
+    font-size: 40px;
+    font-family: 'Futura Now Text';
+}
+
+.arrival-product-box{
+    padding: 56px 36px;
+    display: flex;
+    overflow:scroll;
+}
+
+.arrival-product{
+    padding: 0px 8px;
+}
+
+.arrivals-pro{
+    width: 400px;
+    height: 400px;
+    position: relative;
+    border-radius: 5px;
+    transition:.4s;
+}
+
+.product1{
+background-image: url(../img/product-one.avif);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+.product1:hover{
+    background-image: url(../img/pro-one.avif);
+}
+
+.product2{
+    background-image: url(../img/pro-two.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition:.4s;
+}
+
+.product2:hover{
+    background-image: url(../img/pro-2.avif);
+}
+
+.product3{
+    background-image: url(../img/pro-three);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition:.4s;
+}
+
+.product3:hover{
+    background-image: url(../img/pro-3.avif);
+}
+
+.product4{
+    background-image: url(../img/pro-four.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition:.4s;
+}
+
+.product4:hover{
+    background-image: url(../img/pro-4.avif);
+}
+
+.product5{
+    background-image: url(../img/pro-five.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition:.4s;
+}
+
+.product5:hover{
+    background-image: url(../img/pro-5.avif);
+}
+
+.product6{
+    background-image: url(../img/pro-six.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition:.4s;
+}
+
+.product6:hover{
+    background-image: url(../img/pro-6.avif);
+}
+
+.product7{
+    background-image: url(../img/pro-seven.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition:.4s;
+}
+
+.product7:hover{
+    background-image: url(../img/pro-7.avif);
+}
+
+.product8{
+    background-image: url(../img/pro-eight.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition:.4s;
+}
+
+.product8:hover{
+    background-image: url(../img/pro-8.avif);
+}
+
+.product9{
+    background-image: url(../img/pro-nine.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition:.4s;
+}
+
+.product9:hover{
+    background-image: url(../img/pro-9.avif);
+}
+
+.product10{
+    background-image: url(../img/pro-ten.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition:.4s;
+}
+
+.product10:hover{
+    background-image: url(../img/pro-10.avif);
+}
+
+.product-stiker{
+    position: absolute;
+    top:10px;
+    left:5px;
+    width:60px;
+}
+
+
+.pro-a{
+    position: absolute;
+    top:15px;
+    right:-15px;
+    width:60px;
+    color: #000;
+    font-size: 20px;
+}
+
+
+/********** star ber *************/
+.star-ber{
+   margin-top: 20px;
+   margin-left: 10px;
+}
+
+.star-box{
+    display: inline-flex;
+    gap: 2px;
+    color:#3a3c4aca;
+    font-size: 12px;
+    font-family: 'FuturaStdBook';
+}
+
+.star-p{
+    margin-left: 6px;
+}
+
+.star-p-two{
+    margin-top: 8px;
+}
+
+.star-p2{
+    color:#3a3c4a;
+    font-size: 15px;
+    line-height: 1.25;
+    font-family: 'FuturaStdBookbold';
+}
+
+.star-button-ber{
+    margin-top: 20px;
+}
+
+.star-box-two{
+    align-items: center;
+}
+
+.star-box-two{
+    display: inline-flex;
+}
+
+.button-ber{
+     width: 132px;
+     padding: 3px;
+     color: white;
+     letter-spacing: 1.5px;
+     font-size: 14px;
+     font-family: 'FuturaStdBookbold';
+     background-color: #000;
+     margin-right: 10px;
+     border-radius: 25px;
+     -webkit-border-radius: 25px;
+     -moz-border-radius: 25px;
+     -ms-border-radius: 25px;
+     -o-border-radius: 25px;
+}
+
+.button-p{
+    font-size: 16px;
+    font-family: 'FuturaStdBookbold';
+}
+
+
+/* content */
+
+.content{
+    width: 100%;
+    height: 100px;
+}
+
